@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Highlight</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
+<style>
+.products{display:flex;gap:20px;flex-wrap:wrap}.product{width:200px;padding:20px;border:1px solid #ccc;position:relative}
+.product.highlight{background-color:lightyellow;border:2px solid orange}.product.selected{background-color:lightgreen}
+.discount{color:red;font-weight:bold}.details{display:none}.favorite{cursor:pointer;font-size:24px}
+</style>
+</head>
+<body>
+<header><h1>Our Products</h1><p>Explore our latest products and offers.</p></header>
+<main><section class="products">
+<article class="product" data-stock="available"><h2>Laptop</h2><p>Price: ₹60,000</p><span class="favorite">♡</span><div class="details"><p>16GB RAM, 512GB SSD</p></div></article>
+<article class="product discount" data-discount="20" data-stock="available"><h2>Smartphone</h2><p>Price: ₹30,000</p><span class="favorite">♡</span><div class="details"><p>128GB Storage, 5G</p></div></article>
+<article class="product" data-stock="out"><h2>Headphones</h2><p>Price: ₹5,000</p><span class="favorite">♡</span><div class="details"><p>Wireless noise cancellation</p></div></article>
+<article class="product discount" data-discount="10" data-stock="available"><h2>Smart Watch</h2><p>Price: ₹8,000</p><span class="favorite">♡</span><div class="details"><p>Heart-rate monitor and GPS</p></div></article>
+<article class="product" data-stock="available"><h2>Keyboard</h2><p>Price: ₹2,500</p><span class="favorite">♡</span><div class="details"><p>Mechanical RGB keyboard</p></div></article>
+</section></main>
+<footer><p>&copy; 2026 Online Store</p></footer>
+</body>
+</html>

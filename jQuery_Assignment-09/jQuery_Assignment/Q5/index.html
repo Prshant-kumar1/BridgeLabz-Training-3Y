@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Members Directory</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
+<style>
+.department{border:2px solid #ccc;margin:20px;padding:15px}.department-title{cursor:pointer;background:#eee;padding:10px}
+.manager{padding:10px;background:lightblue;cursor:pointer}.employee{padding:10px;margin:5px;background:#f5f5f5}
+.employee.highlight{background:lightgreen;border:2px solid green}.contact{display:none;color:blue}
+.team{margin-left:20px}button{padding:10px 15px;margin:10px}
+</style>
+</head>
+<body>
+<header><h1>Team Members Directory</h1><p>Explore managers, departments and employees.</p></header>
+<main>
+<button id="randomEmployee">Select Random Employee</button>
+<button id="collapseTeams">Collapse / Expand Teams</button>
+
+<section class="department">
+<h2 class="department-title">Development Department</h2>
+<div class="team">
+<div class="manager">Manager: Rahul</div>
+<div class="employee"><strong>Amit</strong><span class="contact">amit@example.com</span></div>
+<div class="employee"><strong>Priya</strong><span class="contact">priya@example.com</span></div>
+<div class="employee"><strong>Rohan</strong><span class="contact">rohan@example.com</span></div>
+</div>
+</section>
+
+<section class="department">
+<h2 class="department-title">Design Department</h2>
+<div class="team">
+<div class="manager">Manager: Neha</div>
+<div class="employee"><strong>Arjun</strong><span class="contact">arjun@example.com</span></div>
+<div class="employee"><strong>Simran</strong><span class="contact">simran@example.com</span></div>
+<div class="employee"><strong>Karan</strong><span class="contact">karan@example.com</span></div>
+</div>
+</section>
+
+<section class="department">
+<h2 class="department-title">Marketing Department</h2>
+<div class="team">
+<div class="manager">Manager: Ankit</div>
+<div class="employee"><strong>Vikas</strong><span class="contact">vikas@example.com</span></div>
+<div class="employee"><strong>Meena</strong><span class="contact">meena@example.com</span></div>
+<div class="employee"><strong>Aditya</strong><span class="contact">aditya@example.com</span></div>
+</div>
+</section>
+
+<section class="department">
+<h2 class="department-title">Data Science Department</h2>
+<div class="team">
+<div class="manager">Manager: Sneha</div>
+<div class="employee"><strong>Dev</strong><span class="contact">dev@example.com</span></div>
+<div class="employee"><strong>Anjali</strong><span class="contact">anjali@example.com</span></div>
+<div class="employee"><strong>Manish</strong><span class="contact">manish@example.com</span></div>
+</div>
+</section>
+</main>
+<footer><p>&copy; 2026 Team Directory</p></footer>
+</body>
+</html>
