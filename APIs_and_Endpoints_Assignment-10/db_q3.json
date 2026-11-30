@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Prepare Project Specifications",
+      "priority": "High Priority",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Submit Time Sheets",
+      "priority": "Low Priority",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "title": "Design Dual-Engine Core Architecture",
+      "priority": "High Priority",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Team Sync Meeting",
+      "priority": "Medium Priority",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Refactor API Controllers",
+      "priority": "Medium Priority",
+      "completed": true
+    }
+  ]
+}
